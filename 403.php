@@ -1,0 +1,1 @@
+<?php $pageTitle='Acesso negado'; include __DIR__.'/includes/header.php'; ?><main class="container simple-page"><div class="empty"><h1>Acesso negado</h1><p>Esta área é exclusiva para administradores.</p><a class="btn primary" href="<?= e(base_url('index.php')) ?>">Voltar ao início</a></div></main><?php include __DIR__.'/includes/footer.php'; ?>

@@ -1,0 +1,20 @@
+# Configuração local / segredos
+config/database.local.php
+.env
+.env.*
+!.env.example
+
+# Logs e arquivos temporários
+*.log
+*.tmp
+*.cache
+
+# IDEs / sistema operacional
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Dependências futuras
+/vendor/
+/node_modules/

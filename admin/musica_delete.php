@@ -1,0 +1,1 @@
+<?php require dirname(__DIR__).'/includes/init.php';require_admin();if(!is_post())redirect('admin/musicas.php');verify_csrf();$id=(int)(post_value('id', 0));$pdo->prepare('DELETE FROM musicas WHERE id=:id')->execute(['id'=>$id]);flash('sucesso','Música excluída.');redirect('admin/musicas.php');

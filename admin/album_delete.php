@@ -1,0 +1,1 @@
+<?php require dirname(__DIR__).'/includes/init.php';require_admin();if(!is_post())redirect('admin/albuns.php');verify_csrf();$id=(int)(post_value('id', 0));$pdo->prepare('DELETE FROM albuns WHERE id=:id')->execute(['id'=>$id]);flash('sucesso','Álbum excluído.');redirect('admin/albuns.php');
