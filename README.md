@@ -1,6 +1,3 @@
-
-HEAD
-
 Aplicação web desenvolvida em **PHP, MySQL, HTML, CSS e JavaScript** para catalogar artistas, álbuns e músicas. O projeto nasceu de um CRUD acadêmico e foi evoluído para incluir autenticação, permissões, favoritos, pesquisa, filtros e um painel administrativo.
 
 ## Demonstração
